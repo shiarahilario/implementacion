@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PharmaDerm RD - Contact Us</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#5bbcd2",
+            "background-light": "#f6f7f8",
+            "background-dark": "#131d1f",
+            "accent": "#004e92",
+          },
+          fontFamily: {
+            "display": ["Manrope", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Manrope', sans-serif;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      font-size: 24px;
+    }
+    .form-input:focus, .form-textarea:focus, .form-select:focus {
+        outline: 1px solid #5bbcd2;
+        border-color: #5bbcd2;
+        box-shadow: none;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark">
+<div class="relative flex min-h-screen w-full flex-col font-display group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-10 flex h-16 items-center border-b border-gray-200/80 dark:border-gray-800/80 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm px-4">
+<div class="flex size-12 shrink-0 items-center justify-start text-accent dark:text-gray-200">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h1 class="text-accent dark:text-gray-100 flex-1 text-center text-lg font-bold leading-tight tracking-[-0.015em]">Contact Us</h1>
+<div class="size-12 shrink-0"></div> <!-- Spacer -->
+</header>
+<main class="flex-1 pb-20">
+<!-- Contact Form Section -->
+<section class="pt-6">
+<h2 class="text-accent dark:text-gray-200 text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2">Send us a Message</h2>
+<div class="flex flex-col gap-3 px-4">
+<!-- Reason for contact -->
+<label class="flex flex-col w-full">
+<p class="text-accent dark:text-gray-300 text-base font-medium leading-normal pb-2">Reason for contact</p>
+<select class="form-select flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-accent dark:text-gray-200 focus:outline-0 focus:ring-0 border border-gray-200 dark:border-gray-700 bg-white dark:bg-background-dark h-14 placeholder:text-gray-400 dark:placeholder:text-gray-500 p-[15px] text-base font-normal leading-normal appearance-none bg-no-repeat bg-right-3" style="background-image: url(&quot;data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' width='24px' height='24px' fill='%23004E92' viewBox='0 0 256 256'%3e%3cpath d='M215.39,92.94a8,8,0,0,0-11.31,0L128,169.05,51.92,92.94a8,8,0,0,0-11.32,11.31l82.05,82.06a8,8,0,0,0,11.32,0l81.42-82.06A8,8,0,0,0,215.39,92.94Z'%3e%3c/path%3e%3c/svg%3e&quot;);">
+<option value="">Select a reason</option>
+<option value="support">General Support</option>
+<option value="dermatologist">Consult a Dermatologist</option>
+<option value="order">Order Inquiry</option>
+</select>
+</label>
+<!-- Full Name -->
+<label class="flex flex-col w-full">
+<p class="text-accent dark:text-gray-300 text-base font-medium leading-normal pb-2">Full Name</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-accent dark:text-gray-200 focus:outline-0 focus:ring-0 border border-gray-200 dark:border-gray-700 bg-white dark:bg-background-dark h-14 placeholder:text-gray-400 dark:placeholder:text-gray-500 p-[15px] text-base font-normal leading-normal" placeholder="Enter your full name" value=""/>
+</label>
+<!-- Email Address -->
+<label class="flex flex-col w-full">
+<p class="text-accent dark:text-gray-300 text-base font-medium leading-normal pb-2">Email Address</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-accent dark:text-gray-200 focus:outline-0 focus:ring-0 border border-gray-200 dark:border-gray-700 bg-white dark:bg-background-dark h-14 placeholder:text-gray-400 dark:placeholder:text-gray-500 p-[15px] text-base font-normal leading-normal" placeholder="Enter your email address" type="email" value=""/>
+</label>
+<!-- Subject -->
+<label class="flex flex-col w-full">
+<p class="text-accent dark:text-gray-300 text-base font-medium leading-normal pb-2">Subject</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-accent dark:text-gray-200 focus:outline-0 focus:ring-0 border border-gray-200 dark:border-gray-700 bg-white dark:bg-background-dark h-14 placeholder:text-gray-400 dark:placeholder:text-gray-500 p-[15px] text-base font-normal leading-normal" placeholder="What is your message about?" value=""/>
+</label>
+<!-- Message -->
+<label class="flex flex-col w-full">
+<p class="text-accent dark:text-gray-300 text-base font-medium leading-normal pb-2">Message</p>
+<textarea class="form-textarea flex w-full min-w-0 flex-1 resize-y overflow-hidden rounded-lg text-accent dark:text-gray-200 focus:outline-0 focus:ring-0 border border-gray-200 dark:border-gray-700 bg-white dark:bg-background-dark h-32 placeholder:text-gray-400 dark:placeholder:text-gray-500 p-[15px] text-base font-normal leading-normal" placeholder="Write your message here..."></textarea>
+</label>
+<!-- Send Button -->
+<div class="pt-3">
+<button class="flex w-full items-center justify-center rounded-xl bg-primary h-14 px-6 text-base font-bold text-white shadow-sm transition-colors hover:bg-primary/90">Send Message</button>
+</div>
+</div>
+</section>
+<!-- Other Ways to Connect Section -->
+<section class="pt-10">
+<h2 class="text-accent dark:text-gray-200 text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-4">Other Ways to Connect</h2>
+<div class="px-4 flex flex-col gap-4">
+<a class="flex items-center gap-4 rounded-xl bg-white dark:bg-gray-800 p-4 shadow-sm" href="#">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-primary/20 text-primary">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div class="flex-1">
+<p class="text-accent dark:text-gray-300 font-medium">Email</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm">support@pharmaderm.do</p>
+</div>
+</a>
+<a class="flex items-center gap-4 rounded-xl bg-white dark:bg-gray-800 p-4 shadow-sm" href="#">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-primary/20 text-primary">
+<span class="material-symbols-outlined">call</span>
+</div>
+<div class="flex-1">
+<p class="text-accent dark:text-gray-300 font-medium">Phone</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm">+1 (809) 555-1234</p>
+</div>
+</a>
+</div>
+</section>
+<!-- Social Media Section -->
+<section class="pt-10">
+<h2 class="text-accent dark:text-gray-200 text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-4">Follow Us</h2>
+<div class="px-4 flex items-center justify-center gap-6">
+<a class="flex h-14 w-14 items-center justify-center rounded-full bg-white dark:bg-gray-800 text-accent dark:text-primary shadow-sm transition-transform hover:scale-110" href="#">
+<img alt="Instagram Logo" class="h-6 w-6" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvNDeNyShaK51EPyeYrdEyxZFCmmpCp2pdZEFadzrjVyc1l2HEm3K0lLB8PigskWuP_4fWjKvETvpc0Fzo3VSsmtod046PYvuTnZ8DFdcsXjJKLjcbPGf0B0g3lpaeAe3616Cxx3pBsjixPcj58bT1fYHvl-A4xQ0TTccl9tjQXAq06imkgCIa1bOh5y1UDPlZS909ekzYgH5Ds_MDx2y59kp-O5sVg6gBUdXjcxXFcDUPKmylDjenEZVBunSSsIpzmI7q4qLV53U"/>
+</a>
+<a class="flex h-14 w-14 items-center justify-center rounded-full bg-white dark:bg-gray-800 text-accent dark:text-primary shadow-sm transition-transform hover:scale-110" href="#">
+<img alt="Facebook Logo" class="h-6 w-6" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_QOBrRThBm_bNrfuO8ACXj1HVB1L5zfjqpafc5jy7UyQ6LZOfiUiWYq02-4SOF9RxMjlmvHZPm20ZFRs2qX995-GHkFle85QCOR1e-bk976Rs1pY_0acUBGzu5XWBmqgOdFUXW5E54wBAn1Mf3EtfS7HiG1XxwrmDwLh0-MUwqnwS6UHUYtRxO-5icoLNBCrptROtUbECGxOVd599NddzMVwtaLOF5baao4bZl8Jk1waue6OnKkHHX1Bw_1ZtghM5K1wCtVYuxzY"/>
+</a>
+<a class="flex h-14 w-14 items-center justify-center rounded-full bg-white dark:bg-gray-800 text-accent dark:text-primary shadow-sm transition-transform hover:scale-110" href="#">
+<img alt="Twitter Logo" class="h-6 w-6" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGbaExBKMiPQ63vrF0S7JmWSI22s3hTaNJrfI2wi367DnVB27OjeJ62Oi9WrvqZoEJgyTjntQ-8iMabmOuH4elvUY2daDQdPrc_xWJBXFYJxthDMot_BYnqJ2ctMTozBm4X4bfpwzLfmzLMi0NT6qeLbjFYO-opLLx47T0TvAtP2Rmcsqo0Fkol9jWvXTGcHVc6wCJypCE5lEBk6aeIgql9d9iaSQu9jg6IBMAfV23TFO6LKeRV-78VXaLLiwHvr098T8WvrsaAvU"/>
+</a>
+</div>
+</section>
+<!-- Location Section -->
+<section class="py-10">
+<h2 class="text-accent dark:text-gray-200 text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-4">Our Location</h2>
+<div class="px-4">
+<div class="flex flex-col overflow-hidden rounded-xl bg-white dark:bg-gray-800 shadow-sm">
+<div class="h-48 bg-gray-200">
+<img alt="Map showing the location of the PharmaDerm RD pharmacy in a city with streets and buildings." class="h-full w-full object-cover" data-location="Santo Domingo, Dominican Republic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDksgq8NBtrmJ31C28vmcLXmrsRbzwzWsFZ0Ph1UulCS8wn3xk-GYcprR10rmOB-CX1wsOJABVE_-tqVwG4RdGhvJhCHWttK_Vsk_tAZvEddc2lxUgs0C6JAr650xw28_LnqNnsklT87gv5W7NTwQ3RK1uxjwH-GYw-OMUkxJaq0QrPK2AmXHJLPPzZHXHcsNCbN6mykLdw4I4eaZJNOS5UTRofKVN5lCpvsxCO4FlJ1Uvfno-XHyi9zghFlGVP54yZyo322pfoVWY"/>
+</div>
+<div class="p-4">
+<p class="text-accent dark:text-gray-300 font-semibold">PharmaDerm RD</p>
+<p class="text-gray-500 dark:text-gray-400 text-sm">Av. Winston Churchill 123, <br/>Ensanche Piantini, Santo Domingo, <br/>Dominican Republic</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+</div>
+</body></html>

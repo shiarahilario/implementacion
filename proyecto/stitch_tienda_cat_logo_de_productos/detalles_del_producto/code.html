@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Product Details - PharmaDerm RD</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#5bbcd2",
+            "background-light": "#f6f7f8",
+            "background-dark": "#131d1f",
+            "cerave-light-blue": "#5DBCD2",
+            "laroche-dark-blue": "#004E92",
+            "soft-grey": "#F5F5F5",
+          },
+          fontFamily: {
+            "display": ["Manrope", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-10 flex items-center justify-between bg-background-light dark:bg-background-dark p-4 pb-2">
+<button class="flex size-10 shrink-0 items-center justify-center rounded-full text-laroche-dark-blue dark:text-white">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</button>
+<div class="flex items-center justify-end gap-2">
+<button class="flex size-10 shrink-0 cursor-pointer items-center justify-center overflow-hidden rounded-full text-laroche-dark-blue dark:text-white">
+<span class="material-symbols-outlined text-2xl">favorite_border</span>
+</button>
+<button class="flex size-10 shrink-0 cursor-pointer items-center justify-center overflow-hidden rounded-full text-laroche-dark-blue dark:text-white">
+<span class="material-symbols-outlined text-2xl">shopping_bag</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow">
+<!-- Header Image Gallery -->
+<div class="@container">
+<div class="@[480px]:px-4 @[480px]:py-3 px-4">
+<div class="bg-cover bg-center flex flex-col justify-end overflow-hidden bg-white @[480px]:rounded-lg min-h-80 rounded-xl" data-alt="CeraVe Hydrating Cleanser bottle on a clean white background." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuANUBGEhNuERGVY62HMR2QlNvSylGzFWef7-XaGmHotCGXWlSrVzAymmGOV2jhyYfKAQ2xbMvG2KJwj5l3Ae4ytT6xitXytP0PVHxk5EnmDxpY-AeYkugx91NB_seTU7Q_U4ksSbzcfpfg2tGq3FOtZDlpa-hRl1CvSmoGwIyZ97CbKQS-uJFs5z59E0AzwViMld9Q--8FgnisJ_ZIklk7r2FfV8Ek4v04k_lfx9__-meFwDJb5PQ2ZMrgWbhpKqDPYBSg3ssEMWu8"); background-position: center 70%;'>
+<div class="flex justify-center gap-2 p-5">
+<div class="h-2 w-5 rounded-full bg-cerave-light-blue"></div>
+<div class="size-2 rounded-full bg-white"></div>
+<div class="size-2 rounded-full bg-white"></div>
+<div class="size-2 rounded-full bg-white"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Product Header -->
+<section class="px-4 pt-4 pb-2">
+<h1 class="text-laroche-dark-blue dark:text-white text-[28px] font-bold leading-tight tracking-tight">CeraVe Hydrating Cleanser</h1>
+<p class="text-gray-500 dark:text-gray-400 text-base font-normal leading-normal pt-1">For Normal to Dry Skin</p>
+</section>
+<!-- Reviews Snippet -->
+<div class="flex items-center gap-4 bg-transparent px-4 py-2">
+<div class="flex items-center gap-1 text-laroche-dark-blue dark:text-white">
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xl">star_half</span>
+</div>
+<p class="text-gray-600 dark:text-gray-300 text-sm font-medium leading-normal flex-1 truncate">4.7 (2,345 reviews)</p>
+</div>
+<!-- Price and Size Selector -->
+<div class="flex items-end justify-between gap-4 bg-transparent px-4 pt-2 pb-4">
+<div class="flex flex-col gap-2">
+<label class="text-sm font-medium text-gray-500 dark:text-gray-400" for="size-selector">Size</label>
+<select class="rounded-lg border-gray-300 bg-white dark:bg-background-dark dark:border-gray-600 dark:text-white focus:border-cerave-light-blue focus:ring-cerave-light-blue" id="size-selector">
+<option>236ml</option>
+<option>473ml</option>
+<option>1L</option>
+</select>
+</div>
+<p class="text-laroche-dark-blue dark:text-white text-3xl font-extrabold leading-none">$14.99</p>
+</div>
+<!-- Information Tabs/Accordion Section -->
+<section class="space-y-4 px-4 py-4">
+<div class="rounded-xl bg-white dark:bg-gray-800 p-4">
+<details open="">
+<summary class="flex cursor-pointer list-none items-center justify-between font-bold text-laroche-dark-blue dark:text-white">
+              Description
+              <span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<p class="mt-3 text-gray-600 dark:text-gray-300">A gentle, non-foaming cleansing lotion with a texture that cleanses, hydrates, and helps restore the skin's protective barrier. Developed with dermatologists, it contains 3 essential ceramides and hyaluronic acid.</p>
+</details>
+</div>
+<div class="rounded-xl bg-white dark:bg-gray-800 p-4">
+<details>
+<summary class="flex cursor-pointer list-none items-center justify-between font-bold text-laroche-dark-blue dark:text-white">
+              How to Use
+              <span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<p class="mt-3 text-gray-600 dark:text-gray-300">Wet skin with lukewarm water. Massage cleanser into skin in a gentle, circular motion. Rinse. Suitable for use on the face, body, and hands.</p>
+</details>
+</div>
+<div class="rounded-xl bg-white dark:bg-gray-800 p-4">
+<details>
+<summary class="flex cursor-pointer list-none items-center justify-between font-bold text-laroche-dark-blue dark:text-white">
+              Ingredients
+              <span class="material-symbols-outlined transition-transform duration-300 group-open:rotate-180">expand_more</span>
+</summary>
+<p class="mt-3 text-gray-600 dark:text-gray-300">AQUA/WATER/EAU, GLYCERIN, CETEARYL ALCOHOL, PEG-40 STEARATE, STEARYL ALCOHOL, POTASSIUM PHOSPHATE, CERAMIDE NP, CERAMIDE AP, CERAMIDE EOP...</p>
+</details>
+</div>
+</section>
+<!-- Key Benefits -->
+<section class="px-4 py-4">
+<h2 class="text-xl font-bold text-laroche-dark-blue dark:text-white mb-4">Key Benefits</h2>
+<div class="grid grid-cols-2 gap-4">
+<div class="flex items-center gap-3 rounded-xl bg-white dark:bg-gray-800 p-3">
+<div class="flex size-10 items-center justify-center rounded-full bg-cerave-light-blue/20 text-cerave-light-blue"><span class="material-symbols-outlined">water_drop</span></div>
+<p class="text-sm font-semibold text-laroche-dark-blue dark:text-gray-200">Hydrating</p>
+</div>
+<div class="flex items-center gap-3 rounded-xl bg-white dark:bg-gray-800 p-3">
+<div class="flex size-10 items-center justify-center rounded-full bg-cerave-light-blue/20 text-cerave-light-blue"><span class="material-symbols-outlined">texture</span></div>
+<p class="text-sm font-semibold text-laroche-dark-blue dark:text-gray-200">For Oily Skin</p>
+</div>
+<div class="flex items-center gap-3 rounded-xl bg-white dark:bg-gray-800 p-3">
+<div class="flex size-10 items-center justify-center rounded-full bg-cerave-light-blue/20 text-cerave-light-blue"><span class="material-symbols-outlined">block</span></div>
+<p class="text-sm font-semibold text-laroche-dark-blue dark:text-gray-200">Fragrance-Free</p>
+</div>
+<div class="flex items-center gap-3 rounded-xl bg-white dark:bg-gray-800 p-3">
+<div class="flex size-10 items-center justify-center rounded-full bg-cerave-light-blue/20 text-cerave-light-blue"><span class="material-symbols-outlined">spa</span></div>
+<p class="text-sm font-semibold text-laroche-dark-blue dark:text-gray-200">Non-Comedogenic</p>
+</div>
+</div>
+</section>
+<!-- Related Products Carousel -->
+<section class="py-6">
+<h2 class="px-4 text-xl font-bold text-laroche-dark-blue dark:text-white">You Might Also Like</h2>
+<div class="mt-4 flex gap-4 overflow-x-auto pl-4 pb-4" style="scrollbar-width: none;">
+<div class="flex w-40 shrink-0 flex-col overflow-hidden rounded-xl bg-white dark:bg-gray-800">
+<img class="h-32 w-full object-cover" data-alt="CeraVe Moisturizing Cream jar." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7si4mLPJ3LWeGQcZKcOj23UYUCGs22bG6UvvwvC0Xvs0rhF2o8PdpZItO4OBmSwsipdAJ32LqSaqzxMRBaX_TvBsBJcde971XpWI1cKeTDdemjx6jh_BhNDHjMwZvc6m7MFW64Bzs98hda9lwCmtoH9vA_26JsVpYtsW-IoHnzOORh5uS_tJM17Kt0XOXPPrxQBqf_2hr7J2cuThd0sQddnUhlpnJK6smPuBUbMUxKA7QflYSpFodYUqVvqxG8VgjjUkTVfB8Bes"/>
+<div class="flex flex-col p-3">
+<h3 class="font-bold text-laroche-dark-blue dark:text-white text-sm truncate">Moisturizing Cream</h3>
+<p class="text-xs text-gray-500 dark:text-gray-400">For Dry Skin</p>
+<p class="mt-2 text-sm font-extrabold text-laroche-dark-blue dark:text-white">$17.99</p>
+</div>
+</div>
+<div class="flex w-40 shrink-0 flex-col overflow-hidden rounded-xl bg-white dark:bg-gray-800">
+<img class="h-32 w-full object-cover" data-alt="La Roche-Posay sunscreen bottle." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYlfXRXBoIv4SFJ-7UaPC1JphDDF_TlT6iQfwYt8PbRgNm3d7oAtf2KaFnx5kDnuRtSoTdr-vqE5s37cMN1ZZJC82axNvMG-1Wa1ncSdbpBUicCDUW4nvwvjVr1VAvHODOiU-bWsjAFeqssO45znYjDZb6xSJ3-1loDvzxwaHG-VcEtRWvwjQo7qjvIWBgoc-0Ds2bkgJYmtCT8mQH2UcLf11O_y4xtjHK-oW73r6iVNOngT6fkv8IHY7XENCn8gimkjRzaNIe70Y"/>
+<div class="flex flex-col p-3">
+<h3 class="font-bold text-laroche-dark-blue dark:text-white text-sm truncate">Anthelios Sunscreen</h3>
+<p class="text-xs text-gray-500 dark:text-gray-400">SPF 60</p>
+<p class="mt-2 text-sm font-extrabold text-laroche-dark-blue dark:text-white">$24.99</p>
+</div>
+</div>
+<div class="flex w-40 shrink-0 flex-col overflow-hidden rounded-xl bg-white dark:bg-gray-800">
+<img class="h-32 w-full object-cover" data-alt="CeraVe Vitamin C Serum bottle." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA67MISA3s6VeGRedsikKiSpWODaxqt-M5Wo46A1sAbvaVzRxXZkfAWY3sbAhZoZt6Fq6fwkUks_kMgBo_4fN7QIFRHuUuQ0EKamltrDqDDaU3a6hvZsGrzgNubiP1ECBDEeGdEBk7gG8PkIz6nVScKHT27jFiUTpl3aV0Jo03GtKWRZG65-udJcMTrjVVJAXQSSIq0f6hloZiSzPAlVmfh7JLS_ea9mGxHaOpf8OFDAZ6m4HMy3_1Nkr5TLnqMNMUiR01ZMo9sBCg"/>
+<div class="flex flex-col p-3">
+<h3 class="font-bold text-laroche-dark-blue dark:text-white text-sm truncate">Vitamin C Serum</h3>
+<p class="text-xs text-gray-500 dark:text-gray-400">Brightening</p>
+<p class="mt-2 text-sm font-extrabold text-laroche-dark-blue dark:text-white">$21.99</p>
+</div>
+</div>
+<div class="w-4 shrink-0"></div> <!-- Spacer -->
+</div>
+</section>
+</main>
+<!-- Sticky Footer with CTA -->
+<footer class="sticky bottom-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm p-4 pt-3 border-t border-gray-200 dark:border-gray-700">
+<button class="flex w-full cursor-pointer items-center justify-center gap-3 overflow-hidden rounded-xl h-14 bg-cerave-light-blue text-white text-base font-bold leading-normal tracking-[0.015em]">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+        Add to Cart
+      </button>
+</footer>
+</div>
+</body></html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PharmaDerm RD - Iniciar Sesión</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#5bbcd2",
+              "background-light": "#f6f7f8",
+              "background-dark": "#131d1f",
+              "brand-light-blue": "#5DBCD2",
+              "brand-dark-blue": "#004E92",
+              "brand-soft-grey": "#F0F2F5",
+            },
+            fontFamily: {
+              "display": ["Manrope", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display">
+<div class="relative flex min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden">
+<div class="absolute inset-0 h-full w-full">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover aspect-auto" data-alt="Soft-focus abstract image of a skincare product texture, with gentle waves and a clean, light blue and white color scheme." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB2Rs3gLpz6hSpao11yuzIi-FP4Qad3nx8XKcT3g4uPZarCasEuW6FwliPMFmPy1ESe8gZRN9zr_56RY88oo0w1vwd6O3A5SoI0UgvWHwo2Jjo6siNfs7b75gnzfXEpAyto203eQgXN9GLvVT3p6MQU4Rl2DfxpLM7UNJG3BKYX7j7BJLQziwJQT7PIiJ-IYCzA6pvgqcHfhYB8vvJMr1_UaHWkZzrwgKx86vpj73k3qq1Z4C3toiWEusADTSh79FReQLf7V8q1zlU"); opacity: 0.1;'></div>
+</div>
+<div class="relative flex w-full flex-1 flex-col items-center justify-center px-4 py-8 sm:px-6 lg:px-8">
+<div class="w-full max-w-sm mx-auto flex flex-col items-center">
+<!-- Logo -->
+<div class="mb-4">
+<svg class="h-12 w-auto text-brand-dark-blue dark:text-brand-light-blue" fill="currentColor" viewbox="0 0 100 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 0C5.37 0 0 5.37 0 12s5.37 12 12 12 12-5.37 12-12S18.63 0 12 0zm0 22C6.48 22 2 17.52 2 12S6.48 2 12 2s10 4.48 10 10-4.48 10-10 10z"></path>
+<path d="M13 7h-2v4H7v2h4v4h2v-4h4v-2h-4V7z"></path>
+<text font-family="Manrope, sans-serif" font-size="14" font-weight="800" x="30" y="18">PharmaDerm</text>
+</svg>
+</div>
+<!-- HeadlineText -->
+<h1 class="text-brand-dark-blue dark:text-white tracking-tight text-3xl font-bold text-center pb-6 pt-2">Bienvenido de nuevo</h1>
+<div class="w-full flex flex-col gap-4">
+<!-- TextField Email -->
+<label class="flex flex-col w-full">
+<p class="text-brand-dark-blue dark:text-gray-300 text-sm font-medium pb-2">Correo electrónico</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-brand-dark-blue dark:text-white dark:bg-background-dark/50 focus:outline-0 focus:ring-2 focus:ring-brand-light-blue/50 border border-gray-300 dark:border-gray-600 bg-brand-soft-grey/50 focus:border-brand-light-blue h-14 placeholder:text-gray-400 dark:placeholder:text-gray-500 p-4 text-base font-normal leading-normal" placeholder="tucorreo@ejemplo.com" type="email" value=""/>
+</label>
+<!-- TextField Password -->
+<label class="flex flex-col w-full">
+<p class="text-brand-dark-blue dark:text-gray-300 text-sm font-medium pb-2">Contraseña</p>
+<div class="flex w-full flex-1 items-stretch">
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-l-lg text-brand-dark-blue dark:text-white dark:bg-background-dark/50 focus:outline-0 focus:ring-2 focus:ring-brand-light-blue/50 border border-gray-300 dark:border-gray-600 bg-brand-soft-grey/50 focus:border-brand-light-blue h-14 placeholder:text-gray-400 dark:placeholder:text-gray-500 p-4 border-r-0 pr-2 text-base font-normal leading-normal" placeholder="Introduce tu contraseña" type="password" value=""/>
+<div class="text-gray-500 flex border border-gray-300 dark:border-gray-600 bg-brand-soft-grey/50 dark:bg-background-dark/50 items-center justify-center pr-4 rounded-r-lg border-l-0">
+<span class="material-symbols-outlined cursor-pointer" data-icon="Eye">visibility</span>
+</div>
+</div>
+</label>
+</div>
+<!-- MetaText Forgot Password -->
+<div class="w-full text-right mt-2">
+<p class="text-brand-dark-blue dark:text-brand-light-blue/80 text-sm font-medium leading-normal underline cursor-pointer hover:text-brand-light-blue">¿Olvidaste tu contraseña?</p>
+</div>
+<!-- Buttons -->
+<div class="w-full flex flex-col gap-4 mt-8">
+<button class="flex w-full items-center justify-center rounded-lg bg-brand-light-blue h-14 text-center text-base font-bold text-white shadow-sm hover:bg-opacity-90 transition-colors">Iniciar sesión</button>
+<button class="flex w-full items-center justify-center rounded-lg border border-brand-dark-blue bg-transparent h-14 text-center text-base font-bold text-brand-dark-blue dark:text-white dark:border-brand-light-blue hover:bg-brand-dark-blue/5 dark:hover:bg-brand-light-blue/10 transition-colors">Registrarse</button>
+</div>
+<!-- Social Login Divider -->
+<div class="flex items-center w-full my-8">
+<div class="flex-grow border-t border-gray-300 dark:border-gray-600"></div>
+<span class="mx-4 text-sm text-gray-500 dark:text-gray-400">O inicia sesión con</span>
+<div class="flex-grow border-t border-gray-300 dark:border-gray-600"></div>
+</div>
+<!-- Social Login Buttons -->
+<div class="flex w-full items-center justify-center gap-6">
+<button class="flex h-12 w-12 items-center justify-center rounded-full border border-gray-300 dark:border-gray-600 bg-white dark:bg-background-dark hover:bg-gray-50 dark:hover:bg-white/10 transition-colors">
+<img alt="Google logo" class="h-6 w-6" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5ToGB1hisBYrx7jU2lva7ZGvhOPYLZjg4eA_4sHERHdOYkMUQIhYUB6VyVArpJoum5YndLZiOCgBiZGWKUtYhb3Ki5SovOF8bb2D02znZvunHC_ctOTB-5HoBB5gqUmJP-ID3Gy3uicnCOiMuyU9u1TMj89B7WUizfnRKDbRv11arPUuau1DSmob_mvA-jZILFfUvLP9rUg3A7p-xctGjN4TycRHnPxISeCZDx27bQSwC3cQbGD5b9rRqhXC_F7DSPi4pAeT1Dhs"/>
+</button>
+<button class="flex h-12 w-12 items-center justify-center rounded-full border border-gray-300 dark:border-gray-600 bg-white dark:bg-background-dark hover:bg-gray-50 dark:hover:bg-white/10 transition-colors">
+<img alt="Apple logo" class="h-6 w-6 dark:invert" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_RMwAGfhn5y6YL-nfxAJ2Ycpstn9_ZmYRFjUIMaf4RsT0ARqjJz5CB-KZs3mMtNLo3plGPMWTcXn0VmgDG48sFlrsQlEdhHp-6_gAiHvyUyBwyzD57qFepK1O8USLgNnEEynHULbKixAXImomv8NF_MNbs8TqR9LR2FIbxaMc3wXCdv2eARDfOZVPEv4p1_8OP0p4PGS6AO3VGV3SN-y0DLRiy7V_pBy-rvGJi_yaXFqTH9YITugzi3fcs6_91waHVMuSIXrm1lU"/>
+</button>
+</div>
+</div>
+</div>
+</div>
+</body></html>
